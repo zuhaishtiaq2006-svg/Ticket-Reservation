@@ -125,7 +125,7 @@ Lahore, Karachi, Islamabad, Peshawar, Quetta, Multan, Faisalabad, Sialkot, Gujra
 
 ### Steps to Run
 1. **Clone the repository:**
-   git clone https://github.com/zuhaishtiaq2006/Ticket-Reservation.git
+  git clone https://github.com/zuhaishtiaq2006-svg/Ticket-Reservation.git
    cd Ticket-Reservation-System
 
 2. **Open in IDE:**
